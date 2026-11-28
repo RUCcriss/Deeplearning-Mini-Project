@@ -185,3 +185,8 @@ cython_debug/
 *.xlsx
 *.xlsm
 *.xlsb
+dataprep/BIV_grouped.csv
+/dataprep/Sdfs
+/data/BIV_EKST_291026.xlsx
+dataprep/BIV_molecular.csv
+dataprep/compound_mapping.csv
