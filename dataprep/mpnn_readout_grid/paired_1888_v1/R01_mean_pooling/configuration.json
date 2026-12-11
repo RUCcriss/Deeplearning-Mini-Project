@@ -1,0 +1,20 @@
+{
+  "pair_id": "R01",
+  "run_id": "R01_mean_pooling",
+  "readout": "Mean pooling",
+  "historical_run": null,
+  "message_units": 64,
+  "message_steps": 4,
+  "dense_units": 128,
+  "batch_size": 32,
+  "epochs": 2000,
+  "patience": 200,
+  "dispensing_form": false,
+  "extended_atom_features": false,
+  "optimize_threshold": false,
+  "weighted_bce": false,
+  "pos_weight_power": null,
+  "max_pos_weight": null,
+  "optimizer": "Adam",
+  "weight_decay": 0.0
+}

@@ -1,0 +1,20 @@
+{
+  "pair_id": "R08",
+  "run_id": "R08_transformer",
+  "readout": "Transformer",
+  "historical_run": null,
+  "message_units": 32,
+  "message_steps": 2,
+  "dense_units": 64,
+  "batch_size": 16,
+  "epochs": 300,
+  "patience": 80,
+  "dispensing_form": true,
+  "extended_atom_features": false,
+  "optimize_threshold": true,
+  "weighted_bce": true,
+  "pos_weight_power": 0.25,
+  "max_pos_weight": 5.0,
+  "optimizer": "Adam",
+  "weight_decay": 0.0
+}

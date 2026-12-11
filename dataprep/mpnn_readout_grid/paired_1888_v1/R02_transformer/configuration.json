@@ -1,0 +1,20 @@
+{
+  "pair_id": "R02",
+  "run_id": "R02_transformer",
+  "readout": "Transformer",
+  "historical_run": "R02",
+  "message_units": 64,
+  "message_steps": 4,
+  "dense_units": 128,
+  "batch_size": 16,
+  "epochs": 2000,
+  "patience": 200,
+  "dispensing_form": false,
+  "extended_atom_features": false,
+  "optimize_threshold": false,
+  "weighted_bce": false,
+  "pos_weight_power": null,
+  "max_pos_weight": null,
+  "optimizer": "Adam",
+  "weight_decay": 0.0
+}
